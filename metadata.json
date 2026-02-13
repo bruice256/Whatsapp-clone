@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Pulse Messaging",
+  "description": "A high-fidelity communication platform featuring real-time AI-assisted text, voice interactions, group chats, and intelligent file analysis powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
